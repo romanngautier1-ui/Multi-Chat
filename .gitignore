@@ -1,0 +1,26 @@
+# Build artefacts
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# Binaries (common names used in this project)
+ser
+cli
+bot
+s
+cl
+c
+
+# Runtime data (generated locally)
+user.txt
+message.txt
+
+# Editor swap/backup
+*~
+*.swp
